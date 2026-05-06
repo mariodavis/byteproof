@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-obsidian font-sans text-gray-400 antialiased;
+}
+
+::selection {
+  background: #00ff9d;
+  color: #000000;
+}
+
+@keyframes terminalType {
+  0% {
+    width: 0;
+  }
+  80% {
+    width: 18ch;
+  }
+  100% {
+    width: 18ch;
+  }
+}
