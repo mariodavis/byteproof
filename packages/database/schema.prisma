@@ -1,1 +1,26 @@
-// Prisma schema for cached on-chain data.
+generator client {
+	provider = "prisma-client-js"
+}
+
+datasource db {
+	provider = "postgresql"
+	url      = env("DATABASE_URL")
+}
+
+model ProjectCache {
+	id          String   @id @default(cuid())
+	projectId   String   @unique
+	title       String
+	status      String
+	updatedAt   DateTime @updatedAt
+	createdAt   DateTime @default(now())
+}
+
+model EscrowCache {
+	id            String   @id @default(cuid())
+	escrowAddress String   @unique
+	projectId     String
+	amountLamports BigInt
+	updatedAt     DateTime @updatedAt
+	createdAt     DateTime @default(now())
+}
