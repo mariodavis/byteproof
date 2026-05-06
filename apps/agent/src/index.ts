@@ -1,1 +1,2 @@
-// Agent entry point.
+export { runAudit } from './engine';
+export type { AuditResult } from './engine';
