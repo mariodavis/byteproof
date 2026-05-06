@@ -1,0 +1,11 @@
+{
+  "name": "@byteproof/database",
+  "private": true,
+  "scripts": {
+    "validate": "prisma validate",
+    "format": "prisma format"
+  },
+  "devDependencies": {
+    "prisma": "^6.9.0"
+  }
+}
